@@ -22,6 +22,8 @@ setup(
         'console_scripts': [
         	'publisher_test = ros2_topic_nodes.publisher_test:main',
 		'subscriber_test = ros2_topic_nodes.subscriber_test:main',
+		'key_publisher = ros2_topic_nodes.key_publisher:main',
+		'key_subscriber = ros2_topic_nodes.key_subscriber:main',
         ],
     },
 )
